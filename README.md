@@ -18,7 +18,7 @@ Inventory reads the Exchange Store mapping table. Search and removal use EWS and
 
 - Windows PowerShell 5.1 and Exchange Management Shell access.
 - An on-premises Exchange mailbox with EWS enabled.
-- The EWS Managed API for searching and removing properties [[https://eightwone.com/2020/10/05/ews-webservices-managed-api/](learn more)]
+- The EWS Managed API for searching and removing properties [Learn More](https://eightwone.com/2020/10/05/ews-webservices-managed-api/)
 
 Import the module:
 
